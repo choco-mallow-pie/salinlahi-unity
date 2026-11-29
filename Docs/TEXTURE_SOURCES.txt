@@ -1,0 +1,9 @@
+fort_stone: Poly Haven 'worn_rock_natural_01' — https://polyhaven.com/a/worn_rock_natural_01 — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+lime_plaster: Poly Haven 'painted_plaster_wall' — https://polyhaven.com/a/painted_plaster_wall — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+whitewash: Poly Haven 'painted_plaster_wall' — https://polyhaven.com/a/painted_plaster_wall — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+worn_planks: Poly Haven 'wood_floor_worn' — https://polyhaven.com/a/wood_floor_worn — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+dark_planks: Poly Haven 'dark_wooden_planks' — https://polyhaven.com/a/dark_wooden_planks — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+table_wood: Poly Haven 'wood_table_worn' — https://polyhaven.com/a/wood_table_worn — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+dark_wood: Poly Haven 'american_walnut_veneer' — https://polyhaven.com/a/american_walnut_veneer — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+leather: Poly Haven 'fabric_leather_02' — https://polyhaven.com/a/fabric_leather_02 — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness
+mortar: Poly Haven 'rough_plaster_brick' — https://polyhaven.com/a/rough_plaster_brick — CC0 1.0 — 2K jpg; ARM repacked to URP metal/AO/smoothness

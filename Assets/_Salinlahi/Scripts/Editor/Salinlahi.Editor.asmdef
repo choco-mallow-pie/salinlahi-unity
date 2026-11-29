@@ -1,0 +1,21 @@
+{
+  "name": "Salinlahi.Editor",
+  "rootNamespace": "Salinlahi.EditorTools",
+  "references": [
+    "Salinlahi.Runtime",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.Editor",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Core.Editor",
+    "Unity.Recorder",
+    "Unity.Recorder.Editor",
+    "Unity.Recorder.Base"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

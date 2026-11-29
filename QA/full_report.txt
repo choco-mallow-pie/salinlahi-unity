@@ -1,0 +1,68 @@
+[7.6] hold Pen
+[10.6]   Pen settled after 3.0s, room FortSantiago, live: 
+[27.7] hold Page
+[31.5]   Page settled after 3.8s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[32.7] hold Lamp
+[36.1]   Lamp settled after 3.4s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[37.2] hold Proof
+[44.5]   Proof settled after 7.2s, room Berlin, live: Proof TopSheet 
+[45.6] hold TopSheet
+[52.9]   TopSheet settled after 7.2s, room Berlin, live: Proof Slip 
+[54.0] hold Slip
+[62.7]   Slip settled after 8.7s, room Berlin, live: Proof 
+[64.7] gaze Drawer
+[74.4] hold Drawer
+[78.6]   Drawer settled after 4.2s, room Berlin, live: Proof Drawer 
+[79.8] hold Drawer
+[84.3]   Drawer settled after 4.6s, room Berlin, live: Proof Slip Drawer Tray 
+[85.5] hold Tray
+[105.5]   Tray settled after 20.0s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[106.6] hold Envelope
+[113.2]   Envelope settled after 6.5s, room HongKong, live: Envelope Ledger 
+[114.3] hold Ledger
+[121.6]   Ledger settled after 7.3s, room HongKong, live: Envelope Letters 
+[122.8] hold Letters
+[132.2]   Letters settled after 9.4s, room HongKong, live: Envelope 
+[134.2] gaze Bell
+[146.0] hold Bell
+[152.9]   Bell settled after 6.9s, room HongKong, live: Envelope Ledger 
+[154.1] hold Ledger
+[157.5]   Ledger settled after 3.4s, room HongKong, live: Envelope Letters Bell Bag 
+[158.7] hold Bag
+[177.7]   Bag settled after 19.0s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[178.8] hold Lid
+[181.5]   Lid settled after 2.6s, room FortSantiago, live: Page Proof Envelope Lid Stove Lamp 
+[182.6] hold Stove
+[188.9]   Stove settled after 6.3s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[190.1] hold Page
+[204.1]   Page settled after 14.1s, room FortSantiago, live: Page Proof Envelope Lid Lamp 
+[205.3] hold Page
+[209.1]   Page settled after 3.8s, room FortSantiago, live: Proof Envelope Lid Stove Lamp 
+[210.3] hold Stove
+[212.6]   Stove settled after 2.4s, room FortSantiago, live: Proof Envelope Lid Lamp 
+[213.8] hold Lid
+[228.6]   Lid settled after 14.8s, room FortSantiago, live: Stove Lamp 
+[229.8] hold Stove
+[262.1]   Stove settled after 32.3s, room FortSantiago, live: Pen Proof Envelope Notebook 
+[263.3] hold Notebook
+[266.4]   Notebook settled after 3.1s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[267.6] hold RecordNext
+[269.2]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[270.3] hold RecordNext
+[271.9]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[273.1] hold RecordNext
+[274.7]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[275.9] hold RecordNext
+[277.5]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[278.6] hold RecordNext
+[280.2]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[281.4] hold RecordNext
+[283.0]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordNext RecordPrev 
+[284.2] hold RecordNext
+[285.8]   RecordNext settled after 1.6s, room FortSantiago, live: Pen Proof Envelope Notebook RecordPrev 
+[286.9] hold Pen
+[289.0]   Pen settled after 2.0s, room FortSantiago, live: Pen Proof Envelope Notebook RecordPrev 
+[290.1] hold Pen
+[292.2]   Pen settled after 2.0s, room FortSantiago, live: Pen 
+[295.2] frames 8662: avg 33.44 ms, p50 33.33, p95 35.05, p99 40.25, worst 581.88
+[295.2] QA walk complete

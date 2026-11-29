@@ -1,0 +1,276 @@
+fileFormatVersion: 2
+guid: 5f99584a7b75f413fbb27a4adfdb2776
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Brass
+    second: {fileID: 2100000, guid: a8a7edbacd6e447f095c66f8c2cc16ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_BagLeather
+    second: {fileID: 2100000, guid: 1dea9e327a3c84b3fab6867f036ac53b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_BagTag
+    second: {fileID: 2100000, guid: 6053dbea5f5cf418b8fb1f40435e72c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Blotter
+    second: {fileID: 2100000, guid: 064c6de2fc75b4a94983fc75205c4de2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_CaseLeather
+    second: {fileID: 2100000, guid: 2ac0c53e96aab4cd2b7e6446471eabd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Ceiling
+    second: {fileID: 2100000, guid: c34b8d369612a4fd79ebc62a1ec9d4fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_ClockFace
+    second: {fileID: 2100000, guid: 18187af3905c24e6bb93d73b87e974a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Cloth
+    second: {fileID: 2100000, guid: f333f7a29d9c544fb929175b86f3639e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Dado
+    second: {fileID: 2100000, guid: c79d5038decd1499b95d7c76841eaa82, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_DeskWood
+    second: {fileID: 2100000, guid: daf576f94438a44c2ba671eb16363a11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_DoorWood
+    second: {fileID: 2100000, guid: 8ca94a0b39daa40c898a64d0a5ecdc14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_EyeChart
+    second: {fileID: 2100000, guid: ba43f9573275b4a69891e3356ef090e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Floor
+    second: {fileID: 2100000, guid: 5c430b548d4a7483cb1d8385e5d92714, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_FrostedGlass
+    second: {fileID: 2100000, guid: 895704abf04484612a8dc75c7ecb1854, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LedgerCloth
+    second: {fileID: 2100000, guid: 08c2cc6fdd91340e0a7d0928ba3b13ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LedgerPage
+    second: {fileID: 2100000, guid: 7d8ac03e150a34d499ca75e4961773fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LetterBack0
+    second: {fileID: 2100000, guid: 2044ae9f63af2484d99ef920f3e592fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LetterBack1
+    second: {fileID: 2100000, guid: c3e5c09c814534fe0baed2a43c43c00e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LetterFront0
+    second: {fileID: 2100000, guid: 4023bc1932724479f83e892b5d19e177, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_LetterFront1
+    second: {fileID: 2100000, guid: 9376d4fc2508948f89c76dd18c922369, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Linen
+    second: {fileID: 2100000, guid: ce86822be3cbe4ac59994d218b0877ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Outside
+    second: {fileID: 2100000, guid: b04a58336a2884ee8bbe9a874ad99283, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_PatientSeated
+    second: {fileID: 2100000, guid: add5a038168374fa78fea133d12a8e77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_PatientStanding
+    second: {fileID: 2100000, guid: 0d5a6d0015c2b45f1a780edb93ebad4c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Pencil
+    second: {fileID: 2100000, guid: 0b9e822c65a364fddae163be5d379625, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_ShutterPaint
+    second: {fileID: 2100000, guid: 810df1f20b4ed4f3cb2a2dbfe7899f73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Trim
+    second: {fileID: 2100000, guid: c30483f73fba84741a89818a3c11c4ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Velvet
+    second: {fileID: 2100000, guid: 307ad042971d54e3a8342712adbd9a1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_HK_Whitewash
+    second: {fileID: 2100000, guid: e2d70a6eca3a240ef83a0cb26a219041, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Iron
+    second: {fileID: 2100000, guid: 9662541b1d3264d5d80642da111d4ba7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_NotebookPages
+    second: {fileID: 2100000, guid: e62b7b00064154925b00d89b7ab0a748, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PaperEdge
+    second: {fileID: 2100000, guid: 6f13064fc8c544806839e7ee22b71868, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Wax
+    second: {fileID: 2100000, guid: f5fce9dd5b80f41e082e5c48f0f51a49, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 1
+    materialSearch: 2
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

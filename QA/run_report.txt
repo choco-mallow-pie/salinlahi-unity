@@ -1,0 +1,11 @@
+[6.1] hold Pen
+[25.0] hold Proof
+[32.1] 10_F2B done in 7.14s, room Berlin
+[33.7] hold Proof
+[39.1] 20_B2F done in 5.40s, room FortSantiago
+[40.6] hold Envelope
+[47.1] 30_F2H done in 6.46s, room HongKong
+[48.7] hold Envelope
+[54.1] 40_H2F done in 5.40s, room FortSantiago
+[55.6] frames 17701: avg 2.79 ms, p50 2.11, p95 6.15, p99 8.57, worst 112.61
+[55.6] QA walk complete

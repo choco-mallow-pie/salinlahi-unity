@@ -1,0 +1,434 @@
+{
+ "cues": [
+  {
+   "id": "F01",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Tomorrow morning, they will shoot me."
+    },
+    {
+     "start": 3.244,
+     "text": "I need to finish this poem before my family arrives."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Bukas ng umaga, babarilin nila ako."
+    },
+    {
+     "start": 3.268,
+     "text": "Kailangan kong matapos ang tulang\nito bago dumating ang pamilya ko."
+    }
+   ],
+   "stopEn": 6.35,
+   "stopFil": 7.12,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "F02",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I don’t want Mother to see me afraid."
+    },
+    {
+     "start": 3.12,
+     "text": "Perhaps I’ll just ask her if she’s eaten."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Ayokong makita ni Inay na natatakot ako."
+    },
+    {
+     "start": 3.364,
+     "text": "Siguro tatanungin ko na lang kung kumain na siya."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "B01",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I wrote this book so people would\nknow what’s happening back home."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Isinulat ko ang aklat na ito para malaman\nng mga tao ang nangyayari sa ating bayan."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "B02",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Two thousand copies. I don’t\nhave enough money to print them."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Dalawang libong sipi. Hindi sapat ang\npera ko para mailimbag ang mga iyon."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "B03",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Máximo is willing to lend me the money."
+    },
+    {
+     "start": 3.22,
+     "text": "But I don’t know when I’ll be able to pay him back."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Handang magpautang si Máximo."
+    },
+    {
+     "start": 3.12,
+     "text": "Pero hindi ko alam kung kailan ko siya mababayaran."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "B04",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I could destroy these pages and owe no one anything."
+    },
+    {
+     "start": 4.012,
+     "text": "But if I give up now, who will\nhear the stories of my people?"
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Puwede kong sunugin ang mga\npahinang ito at wala akong uutangan."
+    },
+    {
+     "start": 4.468,
+     "text": "Pero kung susuko ako ngayon, sino ang\nmakaririnig sa kuwento ng ating mga kababayan?"
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "B05",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I can’t give up on this book now. Thank\nyou, Máximo. I’ll see this through."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Hindi ko na puwedeng sukuan ang aklat na\nito. Salamat, Máximo. Tatapusin ko ito."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "H01",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "People back home are being punished because of me."
+    },
+    {
+     "start": 3.652,
+     "text": "I’ve written to the Governor. I’m\ngoing back to face the charges."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "May mga taong pinarurusahan sa atin dahil sa akin."
+    },
+    {
+     "start": 4.156,
+     "text": "Sumulat ako sa Gobernador. Uuwi\nako para harapin ang mga paratang."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "H02",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I wrote these yesterday, in case I never return."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Isinulat ko ang mga ito kahapon,\nsakaling hindi na ako makabalik."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "H03",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "One for my family. One for the Filipino people."
+    },
+    {
+     "start": 4.684,
+     "text": "They’re to be opened after my death."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Isa para sa pamilya ko. Isa para sa mga Pilipino."
+    },
+    {
+     "start": 5.02,
+     "text": "Bubuksan ang mga ito pagkamatay ko."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "H04",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "My family is safe here. I have\npatients who need me. I could stay."
+    },
+    {
+     "start": 6.484,
+     "text": "But how can I let innocent\npeople suffer in my place?"
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Ligtas dito ang pamilya ko. May mga pasyenteng\nnangangailangan sa akin. Puwede akong manatili rito."
+    },
+    {
+     "start": 8.212,
+     "text": "Pero paano ko hahayaang magdusa\nang mga inosente dahil sa akin?"
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "H05",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Please keep these for me, Doctor.\nOpen them only after my death."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Pakitago ang mga ito, Doktor.\nBuksan mo lang kapag patay na ako."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "F03",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Maybe I can hide the poem in here."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Baka puwede kong itago rito ang tula."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "F04",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I wish I had more time. There is\nso much I still want to tell them."
+    },
+    {
+     "start": 5.476,
+     "text": "¡Adiós, queridos seres, morir es descansar!\nFarewell, dear ones— to die is to rest."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Sana may oras pa ako. Ang dami ko\npang gustong sabihin sa kanila."
+    },
+    {
+     "start": 5.62,
+     "text": "¡Adiós, queridos seres, morir es descansar!\nPaalam, mga minamahal— ang mamatay ay pamamahinga."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "F07",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "Have you eaten? Take this home for Mother."
+    },
+    {
+     "start": 4.012,
+     "text": "There is something inside."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Kumain na ba kayo? Iuwi mo ito para kay Inay."
+    },
+    {
+     "start": 4.492,
+     "text": "There is something inside.\n(May laman ito sa loob.)"
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "F08",
+   "en": [
+    {
+     "start": 0,
+     "text": "…Pepe."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0,
+     "text": "…Pepe."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Relative"
+  },
+  {
+   "id": "B06",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "All those years of work… for nothing."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Lahat ng taon na ginugol ko rito… nasayang lang."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "R01",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I almost gave up on that book. Tomorrow I’ll\nbe gone, but my words can still reach people."
+    },
+    {
+     "start": 7.42,
+     "text": "They don’t have to remember my name."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Muntik ko nang sukuan ang aklat na iyon."
+    },
+    {
+     "start": 3.12,
+     "text": "Bukas, wala na ako, pero may\nmakababasa pa rin ng mga isinulat ko."
+    },
+    {
+     "start": 8.164,
+     "text": "Hindi nila kailangang maalala ang pangalan ko."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  },
+  {
+   "id": "R02",
+   "en": [
+    {
+     "start": 0.0,
+     "text": "I wasn’t the only one who suffered."
+    },
+    {
+     "start": 3.12,
+     "text": "I hope that when people remember me,\nthey remember those who suffered, too."
+    }
+   ],
+   "fil": [
+    {
+     "start": 0.0,
+     "text": "Hindi lang ako ang nagdusa. Sana, kapag naalala\nnila ako, maalala rin nila ang ibang nagdusa."
+    }
+   ],
+   "stopEn": 0.0,
+   "stopFil": 0.0,
+   "speaker": "Rizal"
+  }
+ ]
+}

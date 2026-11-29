@@ -1,0 +1,28 @@
+SALINLAHI: ANG UNANG PILIPINO
+Team Choco Mallow Pie
+
+A course project on José Rizal. The cell, the Berlin room and the Hong Kong clinic are reconstructions. Their furniture, papers and props are informed by the historical record and were then rebuilt for play. Where the record is silent, the details are invented and are labelled as reconstructions in the project manifest.
+
+WORDS
+Rizal's untitled farewell poem (1896), known as "Mi último adiós", is in the public domain. The stanzas shown were checked against Project Gutenberg eBook 18600 and Wikisource. Editions differ slightly in punctuation.
+The manuscript lines in the Berlin room are from Noli me tángere (1887), chapter I, which is in the public domain.
+The dialogue follows the team's 29 November 2026 working screenplay.
+
+VOICES
+José Rizal speaks in Microsoft's stock Philippine English voice James and Filipino voice Angelo. The Spanish farewell and the poem's last line are voiced by Álvaro. The relative is voiced by Blessica.
+
+SOUND
+Recorded sounds by Joseph SARDIN, BigSoundBank (bigsoundbank.com), CC0: rain on glass, wind, a Paris street with horses, harbour gulls, a grandfather clock, a printing press, a handbell, drawers, a book, pages, a pencil, paper, footsteps, marching, keys, a lock, creaking doors and a man's cough. Each was edited and filtered to sit in its room.
+Every other sound is original and was synthesized for this game. That includes the stove, the pen and nib, the tram, the harbour whistle, the room tones and the guitar theme.
+
+PICTURES
+Berlin street view: Library of Congress, item 2002713620.
+Hong Kong harbour: John Thomson, "The harbour, Hong Kong", 1868–1871, Wellcome Collection. Credited under CC BY 4.0.
+Both are period photographs, softened and seen through the window glass.
+Surface scans are from Poly Haven (polyhaven.com) under CC0. They are listed in Docs/TEXTURE_SOURCES.txt once fetched.
+
+TYPE
+Cormorant Garamond by Christian Thalmann. Barlow by Jeremy Tribby. Allura by Rob Leuschke. All three are under the SIL Open Font License 1.1.
+
+ENGINE
+Made with Unity 6.3 and the Universal Render Pipeline.

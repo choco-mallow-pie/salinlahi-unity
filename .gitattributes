@@ -1,0 +1,24 @@
+# Unity YAML: let git merge text, never normalise line endings
+*.unity      text eol=lf merge=unityyamlmerge
+*.prefab     text eol=lf merge=unityyamlmerge
+*.asset      text eol=lf merge=unityyamlmerge
+*.mat        text eol=lf merge=unityyamlmerge
+*.meta       text eol=lf
+*.cs         text diff=csharp
+*.uss        text
+*.tss        text
+*.shader     text
+*.json       text
+*.md         text
+
+# Binary assets: stored as plain git objects (largest file < 10 MB), marked binary
+*.fbx   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.wav   binary
+*.ogg   binary
+*.mp3   binary
+*.ttf   binary
+*.otf   binary
+*.mp4   binary

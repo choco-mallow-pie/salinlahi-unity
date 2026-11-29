@@ -1,0 +1,141 @@
+/* SALINLAHI — interface style. Warm ink on candle-dark; Cormorant Garamond for voice and title,
+   Barlow for interface labels. Everything readable at 1280×720 and scales with the text size setting. */
+
+.sal-root {
+    flex-grow: 1;
+    -unity-font: url("../Fonts/Barlow-Regular.ttf");
+    -unity-font-definition: initial;
+    color: rgb(240, 230, 214);
+}
+
+/* ------------------------------------------------------------------ HUD */
+.sal-hud { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.sal-reticle { position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin-left: -18px; margin-top: -18px; }
+.sal-gaze-label {
+    position: absolute; left: 0; right: 0; top: 50%; margin-top: 26px;
+    -unity-text-align: upper-center; font-size: 17px; letter-spacing: 1px;
+    -unity-font: url("../Fonts/CormorantGaramond-MediumItalic.ttf"); -unity-font-definition: initial;
+    color: rgba(245, 236, 220, 0.92); text-shadow: 0 1px 3px rgba(0,0,0,0.85);
+    opacity: 0; transition-property: opacity; transition-duration: 0.35s;
+}
+.sal-gaze-label.visible { opacity: 1; }
+
+.sal-card {
+    position: absolute; left: 6%; bottom: 9%; padding-left: 16px;
+    transition-property: opacity; transition-duration: 0.9s; transform-origin: left bottom;
+}
+.sal-card-rule { position: absolute; left: 0; top: 4px; bottom: 4px; width: 2px; background-color: rgba(214, 170, 96, 0.85); }
+.sal-card-place {
+    font-size: 15px; letter-spacing: 2.4px; -unity-font: url("../Fonts/Barlow-SemiBold.ttf"); -unity-font-definition: initial;
+    color: rgb(226, 190, 128); text-shadow: 0 1px 3px rgba(0,0,0,0.9);
+}
+.sal-card-date {
+    font-size: 22px; margin-top: 2px; -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial;
+    color: rgb(244, 236, 222); text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+}
+.sal-card.prompt .sal-card-place { font-size: 26px; letter-spacing: 7px; -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial; color: rgb(244, 232, 210); }
+.sal-card.prompt .sal-card-date { font-size: 18px; -unity-font: url("../Fonts/Barlow-Regular.ttf"); -unity-font-definition: initial; color: rgba(240, 230, 214, 0.85); }
+
+.sal-caption-box {
+    position: absolute; left: 15%; right: 15%; bottom: 7%;
+    align-items: center; transition-property: opacity; transition-duration: 0.3s; transform-origin: center bottom;
+}
+.sal-caption {
+    -unity-text-align: middle-center; white-space: normal; font-size: 26px;
+    -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial;
+    color: rgb(248, 242, 230); padding: 6px 18px 8px 18px; border-radius: 3px;
+    background-color: rgba(10, 8, 6, 0.46); text-shadow: 0 1px 3px rgba(0,0,0,0.9); max-width: 900px;
+}
+.sal-caption-box.italic .sal-caption { -unity-font: url("../Fonts/CormorantGaramond-MediumItalic.ttf"); -unity-font-definition: initial; color: rgb(214, 226, 240); }
+.sal-hint {
+    position: absolute; left: 20%; right: 20%; bottom: 17%;
+    -unity-text-align: middle-center; white-space: normal; font-size: 19px;
+    -unity-font: url("../Fonts/CormorantGaramond-MediumItalic.ttf"); -unity-font-definition: initial;
+    color: rgba(236, 226, 206, 0.92); text-shadow: 0 1px 4px rgba(0,0,0,0.95);
+    transition-property: opacity; transition-duration: 1.2s;
+}
+.sal-fade { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgb(0,0,0); opacity: 0; }
+
+/* ------------------------------------------------------------------ title */
+.sal-title-screen { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.sal-title-shade {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 62%;
+    background-image: url("TitleShade.png"); -unity-background-scale-mode: stretch-to-fill;
+}
+.sal-title-col { position: absolute; left: 8%; top: 18%; width: 520px; }
+.sal-seal { width: 46px; height: 46px; margin-bottom: 18px; background-image: url("Seal.png"); -unity-background-image-tint-color: rgb(214, 170, 96); }
+.sal-wordmark {
+    font-size: 86px; letter-spacing: 16px; -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial;
+    color: rgb(246, 236, 218); text-shadow: 0 2px 10px rgba(0,0,0,0.6); margin-left: -4px;
+}
+.sal-subtitle {
+    font-size: 30px; margin-top: -6px; letter-spacing: 2px; -unity-font: url("../Fonts/CormorantGaramond-MediumItalic.ttf"); -unity-font-definition: initial;
+    color: rgb(222, 188, 130);
+}
+.sal-title-rule { width: 64px; height: 2px; background-color: rgba(214, 170, 96, 0.8); margin-top: 28px; margin-bottom: 26px; }
+.sal-menu { align-items: flex-start; }
+.sal-menu-button {
+    background-color: rgba(0,0,0,0); border-width: 0; border-left-width: 2px; border-left-color: rgba(214,170,96,0);
+    padding: 7px 0 7px 14px; margin: 2px 0 2px -16px; -unity-text-align: middle-left;
+    font-size: 17px; letter-spacing: 3.2px; -unity-font: url("../Fonts/Barlow-SemiBold.ttf"); -unity-font-definition: initial;
+    color: rgba(238, 226, 206, 0.78); transition-property: color, border-left-color, padding-left; transition-duration: 0.25s;
+}
+.sal-menu-button:hover, .sal-menu-button:focus {
+    color: rgb(255, 246, 228); border-left-color: rgb(214, 170, 96); padding-left: 22px;
+}
+.sal-menu-button:active { color: rgb(226, 190, 128); }
+.sal-title-foot { position: absolute; left: 8%; right: 8%; bottom: 5%; flex-direction: row; justify-content: space-between; }
+.sal-foot-text { font-size: 13px; letter-spacing: 1px; color: rgba(230, 218, 196, 0.55); }
+
+/* ------------------------------------------------------------------ modals */
+.sal-modal {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0; align-items: center; justify-content: center;
+    background-color: rgba(8, 6, 4, 0.62);
+}
+.sal-modal-box, .sal-pause-box, .sal-settings-box, .sal-credits-box {
+    background-color: rgba(22, 18, 14, 0.94); border-width: 1px; border-color: rgba(214, 170, 96, 0.35);
+    padding: 34px 44px 30px 44px; border-radius: 2px;
+}
+.sal-pause-box { min-width: 380px; }
+.sal-settings-box { width: 780px; height: 600px; }
+.sal-credits-box { width: 760px; height: 620px; }
+.sal-modal-title, .sal-pause-title {
+    font-size: 34px; margin-bottom: 18px; -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial;
+    color: rgb(246, 236, 218);
+}
+.sal-modal-note { font-size: 15px; color: rgba(230, 218, 196, 0.7); margin-top: 14px; white-space: normal; max-width: 560px; }
+.sal-row-center { flex-direction: row; justify-content: center; }
+.sal-lang-button {
+    width: 220px; height: 64px; margin: 8px; font-size: 26px; background-color: rgba(255,255,255,0.03);
+    -unity-font: url("../Fonts/CormorantGaramond-Medium.ttf"); -unity-font-definition: initial;
+    border-width: 1px; border-color: rgba(214,170,96,0.35); color: rgb(244, 234, 216);
+}
+.sal-lang-button:hover, .sal-lang-button:focus { border-color: rgb(214,170,96); background-color: rgba(214,170,96,0.12); }
+
+.sal-tabs { flex-direction: row; margin-bottom: 12px; border-bottom-width: 1px; border-bottom-color: rgba(214,170,96,0.25); }
+.sal-tab {
+    background-color: rgba(0,0,0,0); border-width: 0; border-bottom-width: 2px; border-bottom-color: rgba(0,0,0,0);
+    font-size: 14px; letter-spacing: 2.4px; -unity-font: url("../Fonts/Barlow-SemiBold.ttf"); -unity-font-definition: initial;
+    color: rgba(238, 226, 206, 0.6); padding: 8px 14px; margin: 0 4px -1px 0;
+}
+.sal-tab.active, .sal-tab:focus, .sal-tab:hover { color: rgb(255, 246, 228); border-bottom-color: rgb(214,170,96); }
+.sal-tab-pages { flex-grow: 1; }
+.sal-tab-page { flex-grow: 1; }
+.sal-row { flex-direction: row; align-items: center; height: 46px; border-bottom-width: 1px; border-bottom-color: rgba(255,255,255,0.05); }
+.sal-row-label { width: 260px; font-size: 16px; color: rgb(236, 226, 208); }
+.sal-row-value { width: 70px; -unity-text-align: middle-right; font-size: 14px; color: rgba(230, 218, 196, 0.7); }
+.sal-slider { flex-grow: 1; }
+.sal-slider #unity-dragger { background-color: rgb(214,170,96); border-width: 0; width: 14px; height: 14px; margin-top: -6px; border-radius: 7px; }
+.sal-slider #unity-tracker { background-color: rgba(255,255,255,0.14); border-width: 0; height: 3px; margin-top: -1px; }
+.sal-slider:focus #unity-dragger { background-color: rgb(255, 230, 180); }
+.sal-toggle { flex-grow: 1; }
+.sal-choice { flex-grow: 1; flex-direction: row; align-items: center; }
+.sal-choice-value { flex-grow: 1; -unity-text-align: middle-center; font-size: 15px; color: rgb(244, 234, 216); }
+.sal-choice-arrow {
+    width: 34px; height: 30px; font-size: 22px; background-color: rgba(255,255,255,0.04); border-width: 1px; border-color: rgba(214,170,96,0.25);
+    color: rgb(226,190,128);
+}
+.sal-choice-arrow:focus, .sal-choice-arrow:hover { border-color: rgb(214,170,96); background-color: rgba(214,170,96,0.14); }
+.sal-help { font-size: 14px; color: rgba(230, 218, 196, 0.7); white-space: normal; margin-top: 14px; }
+.sal-credits-scroll { flex-grow: 1; margin-bottom: 12px; }
+.sal-credits-text { white-space: normal; font-size: 15px; color: rgb(232, 222, 204); }
