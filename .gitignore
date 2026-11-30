@@ -36,3 +36,8 @@ Thumbs.db
 !/QA/*.jpg
 !/QA/sheet_*.png
 /QA/editor_screenshots/
+
+# Python tooling / agent skills
+__pycache__/
+*.pyc
+*.pyo
