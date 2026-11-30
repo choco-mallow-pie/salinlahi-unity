@@ -1,0 +1,35 @@
+# Salinlahi Unity — agent instructions
+
+## Identity and scope
+
+This is the Unity production repository choco-mallow-pie/salinlahi-unity, using Git main. The independent /home/kyle/projects/salinlahi is a Three.js prototype with existing local changes. Do not alter it as part of Unity work. Salinlahi is a five-minute first-person Rizal historical narrative visiting Fort Santiago, Berlin and Hong Kong. Follow the repository README and its Docs.
+
+Unity version is pinned to 6000.3.29f1 with URP 17.3.0. WattzUp uses a separate installed Editor (6000.3.7f1); never modify its project, settings, packages or Editor setup. Use Git here, not UVCS/Plastic SCM. Do not push, merge or change branches without authorization.
+
+## Workflow
+
+1. Before Unity work read .agents/skills/unity-workflow-router/SKILL.md, then only the relevant task skill. Code/docs investigations can stay offline.
+2. Use the existing /home/kyle/.local/bin/unity CLI; inspect exact CLI flags and selected project/version before running commands.
+3. For any actual live Editor request, get a reservation in THIS project using Tools/UnityAccess/editor_queue.py. Check owns_editor before live operations and release when complete; do not borrow/reset WattzUp queue state.
+4. Main scene: Assets/_Salinlahi/Scenes/Main.unity. Scripted scene/material generation: Salinlahi.EditorTools.SalinlahiBuilder.BuildEverything. Existing QA: SalinlahiQA.cs. Inspect diffs after generated assets, preserve .meta GUIDs and run real verification before asserting gameplay works.
+5. The repo specifies a pinned CoplayDev MCP package. Let its manifest resolve when imported. MCP configuration does not imply a live connection. Prefer existing Editor tools/Unity CLI instead of extra bridges or unreviewed package installs.
+6. Keep one Editor owner, do not edit scene/prefab YAML while open, and place local builds under ignored Builds/. Protect local saves and user assets during tests.
+7. Skills copied from WattzUp are generic references, not authority for WattzUp paths, household gameplay, UVCS commands, saved games, characters, Discord targets or notifications. Never copy game source or environment secrets over.
+
+## Discord milestone reporting
+
+The user explicitly authorized automatic updates about major substantive Salinlahi milestones and important blockers to the connected Discord webhook. Use .agents/skills/discord-webhook/SKILL.md and Tools/AgentDiscord/notify.py. Check --status once per substantive task. For every major visual change (scenes, artwork, lighting, UI, interactions, character hands), send relevant fresh actual screenshots, preferably together with the milestone. Captures must be taken through the authorized Unity workflow and project-local Editor queue. Do not claim an old source image is a new gameplay screenshot. If screenshots are not yet available, say so. Do not spam trivial updates, disclose credentials, send private data or ping users unless explicitly requested.
+
+## Safe Git integration
+
+Use .agents/skills/safe-merge/SKILL.md for pulls, merges, rebases and cherry-picks. Run its read-only preflight, preserve all contributors, and verify Unity metadata and compile after integration. The old UVCS skill is only an inactive reference.
+
+## Skill library management
+
+22 active reusable skills are canonical in .agents/skills and mirrored to .claude/skills and .commandcode/skills. Includes the active discord-webhook skill. Inactive WattzUp-only references are in Tools/WattzUpLegacySkills. The broken Windows-only orchestrate symlink was not copied.
+
+To sync: python3 Tools/AgentSkills/manage.py --sync
+To check: python3 Tools/AgentSkills/manage.py --check
+To test mirrors: python3 Tools/AgentSkills/manage.py --self-check
+
+Always report separately whether the repo was cloned, exact Editor installed, Unity packages imported, scripts compiled, scenes generated, QA passed and Player built.

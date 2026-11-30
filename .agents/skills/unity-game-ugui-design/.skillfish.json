@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "unity-game-ugui-design",
+  "owner": "akiojin",
+  "repo": "unity-mcp-server",
+  "path": ".claude-plugin/plugins/unity-mcp-server/skills/unity-game-ugui-design",
+  "branch": "main",
+  "sha": "391a97de8e0403158958c667f08ee0596c663a24",
+  "source": "manual"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference-Inspired Art"
+  short_description: "Original assets with a coherent visual identity"
+  default_prompt: "Use $reference-inspired-art to turn these references into original assets that belong to our project."

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-11-30 Salinlahi import",
+  "canonical": ".agents/skills",
+  "project_mirrors": [
+    ".claude/skills",
+    ".commandcode/skills"
+  ],
+  "global_router_mirrors": [],
+  "skills": [
+    {
+      "name": "art-direct",
+      "repo": "nraford7/art-direct",
+      "ref": "2b2c4506abbe9839c36a52728f1a0f9a98c0b5f9",
+      "path": ".",
+      "upstream_entry_sha256": "338184b965f3f212b3cb1b8da94d2e002f3682876cbaa6551efe25982782a20e",
+      "adaptation": "Provider-neutral WattzUp art workflow; upstream entry and MIT license retained"
+    },
+    {
+      "name": "autonomous-polish",
+      "origin": "existing local skill"
+    },
+    {
+      "name": "caveman",
+      "origin": "existing local skill"
+    },
+    {
+      "name": "discord-webhook",
+      "origin": "WattzUp shared Discord sender adapted for Salinlahi, reused private connected webhook"
+    },
+    {
+      "name": "initialize-ai-navigation",
+      "repo": "Unity-Technologies/skills",
+      "ref": "089bedebab64e9e75943b19a364c7aec2162a7e7",
+      "path": "skills/initialize-ai-navigation",
+      "upstream_entry_sha256": "043cfbb69424c3450e347b5d6079e97c27fe465d64266fe445bcaa589d451d2b",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "optimize-text-mesh-pro",
+      "repo": "Unity-Technologies/skills",
+      "ref": "089bedebab64e9e75943b19a364c7aec2162a7e7",
+      "path": "skills/optimize-text-mesh-pro",
+      "upstream_entry_sha256": "6f5cf0b5b2d350c33671b995822049dd769f1fb25c7d7c7d193115510eab1792",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "ponytail",
+      "origin": "existing local skill"
+    },
+    {
+      "name": "procedural-illustration",
+      "repo": "cloveric/claude-drawing-skill",
+      "ref": "4886ed820dd11ba5e3f32fce0ad3560edba849db",
+      "path": ".",
+      "upstream_entry_sha256": "805a9396fe707007db61ee51496f077a47eef589dd09081c9215d47fc7404721",
+      "adaptation": "Selected material renderers only; neutral name, English entrypoint, no dependency installation",
+      "included_resources": [
+        "lib/clay.py",
+        "lib/core.py",
+        "lib/gouache.py",
+        "lib/newscollage.py",
+        "lib/notebook.py",
+        "lib/papercut.py",
+        "lib/sticker.py",
+        "requirements.txt"
+      ]
+    },
+    {
+      "name": "project-auditor-fixes",
+      "repo": "Unity-Technologies/skills",
+      "ref": "089bedebab64e9e75943b19a364c7aec2162a7e7",
+      "path": "skills/project-auditor-fixes",
+      "upstream_entry_sha256": "5ec30573f30828725c1988c017342e26b33f4e4f12b2b91a6a074702ab4ef136",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "reference-inspired-art",
+      "repo": "MengTo/Skills",
+      "ref": "1de14e21b2ba8937c0f7f6ddca581cf7cd9d94af",
+      "path": "agent-skills/codex/generate-reference-inspired-brand-worlds",
+      "upstream_entry_sha256": "785ccaafa4802ad28cfe110cdadd9c2cd9610191943798806548ad75d2ecee0c",
+      "adaptation": "Provider-neutral WattzUp art workflow; upstream entry and MIT license retained"
+    },
+    {
+      "name": "safe-merge",
+      "origin": "Adapted from WattzUp safe-uvcs-merge for Salinlahi Git, with legacy original preserved"
+    },
+    {
+      "name": "systematic-debugging",
+      "repo": "obra/superpowers",
+      "ref": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "path": "skills/systematic-debugging",
+      "upstream_entry_sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-cli",
+      "repo": "Unity-Technologies/skills",
+      "ref": "089bedebab64e9e75943b19a364c7aec2162a7e7",
+      "path": "skills/unity-cli",
+      "upstream_entry_sha256": "e1d29b188de90eb792f7fa494c0bf1af65c601651592e4b98387f611364c90d0",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-debug",
+      "repo": "tipoLi5890/unity-dev-skills",
+      "ref": "b9feb8f73a1a7bba34efed9618ece724341db7fe",
+      "path": "skills/unity-debug",
+      "upstream_entry_sha256": "0f3f2b39f73649b753f4f4bfd0e92f5560bd53ae081ca84c16aaa706dad7ee30",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-game-ugui-design",
+      "origin": "existing local skill"
+    },
+    {
+      "name": "unity-game-ui-toolkit-design",
+      "origin": "existing local skill"
+    },
+    {
+      "name": "unity-pipeline",
+      "repo": "Unity-Technologies/skills",
+      "ref": "089bedebab64e9e75943b19a364c7aec2162a7e7",
+      "path": "skills/unity-pipeline",
+      "upstream_entry_sha256": "e99986c2b3b5ccc8f4c87c0ebdc340612297504202355159f18decf1281727e8",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-play-harness",
+      "repo": "tipoLi5890/unity-dev-skills",
+      "ref": "b9feb8f73a1a7bba34efed9618ece724341db7fe",
+      "path": "skills/unity-play-harness",
+      "upstream_entry_sha256": "00ba78ed5ad4c772c55f87c73f9ef39b5a9d12b427333804b6f4e45eac8c493f",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-profiling",
+      "repo": "tipoLi5890/unity-dev-skills",
+      "ref": "b9feb8f73a1a7bba34efed9618ece724341db7fe",
+      "path": "skills/unity-profiling",
+      "upstream_entry_sha256": "73b68540168e93b75805fe262cd05e8b63d406bd7f61c106113380e7b387e65e",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    },
+    {
+      "name": "unity-skill-maintenance",
+      "origin": "WattzUp routing/maintenance"
+    },
+    {
+      "name": "unity-workflow-router",
+      "origin": "WattzUp routing/maintenance"
+    },
+    {
+      "name": "verification-before-completion",
+      "repo": "obra/superpowers",
+      "ref": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "path": "skills/verification-before-completion",
+      "upstream_entry_sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+      "adaptation": "WattzUp entrypoint; original resources retained, not executed"
+    }
+  ],
+  "imported_from": "WattzUp shared skills with Salinlahi-specific overrides"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Art Direction"
+  short_description: "Distinctive concepts for UI and non-UI assets"
+  default_prompt: "Use $art-direct to develop and execute a distinctive visual direction for this asset."

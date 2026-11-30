@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "unity-game-ui-toolkit-design",
+  "owner": "akiojin",
+  "repo": "unity-mcp-server",
+  "path": ".claude-plugin/plugins/unity-mcp-server/skills/unity-game-ui-toolkit-design",
+  "branch": "main",
+  "sha": "92c25e7cf8848ae97de385c3cecf9c3758bdfa21",
+  "source": "manual"
+}

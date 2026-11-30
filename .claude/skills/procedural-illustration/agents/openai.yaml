@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural Illustration"
+  short_description: "Material-aware paper, paint, collage and clay art"
+  default_prompt: "Use $procedural-illustration to render this asset in a material and composition that suit its art direction."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Safe Git Merge"
+  short_description: "Protect team changes and Unity metadata in Git merges"

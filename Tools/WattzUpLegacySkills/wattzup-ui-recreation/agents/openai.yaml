@@ -1,0 +1,4 @@
+interface:
+  display_name: "WattzUp UI Recreation"
+  short_description: "Rebuild a WattzUp screen 1:1 from its reference"
+  default_prompt: "Use $wattzup-ui-recreation to rebuild this WattzUp screen from its reference image, measure and compare the capture, and keep story hooks and saves intact."

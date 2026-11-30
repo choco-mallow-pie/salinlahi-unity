@@ -1,0 +1,14 @@
+{
+  "_note": "Exact ink-box checks cover unchanged elements only. Quantity was removed and the description/stat/power column re-spaced on 2026-11-03 to end at y=780; that column intentionally differs from the PNG, so use the crop for visual review instead of scoring its old row positions. Final visual check (2026-11-03): a settled 1920x1080 Game View showed the column aligned with the item stage; unchanged text ink stayed within 2 px, the modal fill sample matched exactly, and the stage shadow differed by at most 3 RGB levels. Capture after ~1.6 s so entrance motion finishes (idle bob moves the appliance art by up to 5 px).",
+  "ink": [
+    {"name": "title",    "box": [435,160,840,225],  "fg": "#FFF3E0"},
+    {"name": "name",     "box": [480,595,840,655],  "fg": "#FFF3E0"},
+    {"name": "pill",     "box": [605,680,715,715],  "fg": "#FFC83A"},
+    {"name": "eff",      "box": [540,730,632,757],  "fg": "#B9AEA2"},
+    {"name": "fundslbl", "box": [435,837,640,857],  "fg": "#B9AEA2"},
+    {"name": "stars",    "box": [630,728,770,756],  "fg": "#FFC83A", "tol": 60},
+    {"name": "close",    "box": [1418,158,1488,228],"fg": "#D90000", "tol": 60}
+  ],
+  "points": [[600,240],[893,500],[660,262],[540,418],[660,560]],
+  "crops": [[395,115,1525,965]]
+}
