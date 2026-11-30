@@ -5,7 +5,7 @@ description: "Route Salinlahi Unity 6.3 work through Git, the correct Editor ver
 
 # Salinlahi Unity workflow router
 
-This is the GitHub repository choco-mallow-pie/salinlahi-unity, NOT WattzUp. Read the project AGENTS.md first. The repository requires Unity 6000.3.29f1 and URP 17.3.0. Keep WattzUp's installed Editor 6000.3.7f1 untouched.
+This is Salinlahi Unity, NOT WattzUp. The canonical checkout uses GitHub choco-mallow-pie/salinlahi-unity; a separate local UVCS workspace may publish a clean export for the laptop. Read the project AGENTS.md first. The repository requires Unity 6000.3.29f1 and URP 17.3.0. Keep WattzUp's installed Editor 6000.3.7f1 untouched.
 
 ## Offline / live routing
 
@@ -29,6 +29,7 @@ This is the GitHub repository choco-mallow-pie/salinlahi-unity, NOT WattzUp. Rea
 - project-auditor-fixes and initialize-ai-navigation: scoped diagnostics or navigation only if present
 - autonomous-polish: authorized open-ended visual or gameplay polish
 - safe-merge: safe Git integration and Unity GUID preservation
+- safe-uvcs-merge: UVCS-specific safe checkins, updates and conflict closure (verified Salinlahi workspace only)
 - discord-webhook: important milestone updates and fresh screenshots sent to the connected Discord
 - unity-skill-maintenance: local canonical skill/library updates
 - verification-before-completion: end-of-task verified evidence
@@ -37,7 +38,7 @@ This is the GitHub repository choco-mallow-pie/salinlahi-unity, NOT WattzUp. Rea
 
 The authoritative source lives under Assets/_Salinlahi. The entrance scene is Assets/_Salinlahi/Scenes/Main.unity. Salinlahi.EditorTools.SalinlahiBuilder.BuildEverything in Assets/_Salinlahi/Scripts/Editor/SalinlahiBuilder.cs creates the project materials, rendering configuration and scenes. Review Git status before/after running it. Existing SalinlahiQA code provides the actual critical path and afternoon journey tests. Use ignored Builds/ for build outputs.
 
-Do not run Plastic SCM / UVCS commands, copy WattzUp gameplay code, borrow WattzUp editor queues/saves, copy secrets, or treat borrowed example probes as installed. Do not claim a successful build, Play test, capture or visual verification without fresh evidence.
+Use safe-merge in Git source checkouts and safe-uvcs-merge only in a verified Salinlahi UVCS workspace; do not run UVCS against the Git checkout, copy WattzUp gameplay code, borrow WattzUp editor queues/saves, copy secrets, or treat borrowed example probes as installed. Do not claim a successful build, Play test, capture or visual verification without fresh evidence.
 
 ## Discord
 

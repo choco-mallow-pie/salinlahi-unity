@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe UVCS Merge"
+  short_description: "Preserve Unity work and attribute merge changelogs"
+  default_prompt: "Use $safe-uvcs-merge to integrate these UVCS changesets, preserve both contributors, and organize session notes by owner."

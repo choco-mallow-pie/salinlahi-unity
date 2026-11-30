@@ -87,6 +87,10 @@
       "origin": "Adapted from WattzUp safe-uvcs-merge for Salinlahi Git, with legacy original preserved"
     },
     {
+      "name": "safe-uvcs-merge",
+      "origin": "Adapted from WattzUp UVCS safe merge for SALINLAHI, with original archived and scripts retained"
+    },
+    {
       "name": "systematic-debugging",
       "repo": "obra/superpowers",
       "ref": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
