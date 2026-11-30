@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Handoff"
+  short_description: "Scout cheaply, delegate creative work, verify results"
+  default_prompt: "Use Creative Handoff to investigate this task, brief one premium creative specialist through Agent Hub, and verify the result."

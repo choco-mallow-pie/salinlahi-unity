@@ -2,7 +2,7 @@
 
 ## Identity and scope
 
-This is the Unity production repository choco-mallow-pie/salinlahi-unity, using Git main. The independent /home/kyle/projects/salinlahi is a Three.js prototype with existing local changes. Do not alter it as part of Unity work. Salinlahi is a five-minute first-person Rizal historical narrative visiting Fort Santiago, Berlin and Hong Kong. Follow the repository README and its Docs.
+This checkout is choco-mallow-pie/salinlahi-unity Git main, an older Unity gameplay snapshot and the portable agent workflow source. The current laptop-facing Unity game is the separate UVCS repository Salinlahi/Salinlahi@20067689500651@cloud on /main (v1.0.0 and later). Never replace UVCS scenes or gameplay with older Git content. The independent /home/kyle/projects/salinlahi is a Three.js prototype; do not alter it as part of Unity work. Salinlahi is a five-minute first-person Rizal historical narrative visiting Fort Santiago, Berlin and Hong Kong. Follow the repository README and its Docs.
 
 Unity version is pinned to 6000.3.29f1 with URP 17.3.0. WattzUp uses a separate installed Editor (6000.3.7f1); never modify its project, settings, packages or Editor setup. Use Git in the original GitHub checkout. For laptop-facing Unity Version Control use a separate verified Salinlahi UVCS workspace; never run cm in the Git checkout or target WattzUp. Do not push, merge or change branches without authorization.
 
@@ -26,11 +26,15 @@ The user explicitly authorized automatic updates about major substantive Salinla
 
 ## Safe Git integration
 
-Use .agents/skills/safe-merge/SKILL.md for pulls, merges, rebases and cherry-picks. Run its read-only preflight, preserve all contributors, and verify Unity metadata and compile after integration. The safe-uvcs-merge skill is also active for confirmed UVCS workspaces. Do not use the Git skill inside UVCS or vice versa.
+Use .agents/skills/safe-merge/SKILL.md for pulls, merges, rebases and cherry-picks. Run its read-only preflight, preserve all contributors, and verify Unity metadata and compile after integration. The safe-uvcs-merge skill is also active for confirmed UVCS workspaces. For UVCS work, also invoke uvcs-merge-accelerator at task start, before handoff and before integration; it supplements, never replaces, the safety gate. Do not use the Git skill inside UVCS or vice versa.
+
+## ChatGPT-only creative delegation and production standard
+
+Follow Docs/AGENT_WORKFLOW_STANDARD.md for task routing, pre-push Discord updates, scope ownership, QA and publication. Creative Handoff is invoked exclusively by ChatGPT chat through Agent Hub, not autonomously by Codex, Claude Code or Command Code. ChatGPT obtains precise context and file locations, briefs one Opus 5.5 specialist with minimal read/write scope, and handles integration and verification. Mirrored skill text is reference documentation, not an instruction for coding agents to self-delegate.
 
 ## Skill library management
 
-23 active reusable skills are canonical in .agents/skills and mirrored to .claude/skills and .commandcode/skills. Includes the active discord-webhook skill. Inactive WattzUp-only references are in Tools/WattzUpLegacySkills. The broken Windows-only orchestrate symlink was not copied.
+25 active reusable skills are canonical in .agents/skills and mirrored to .claude/skills and .commandcode/skills. Includes the active discord-webhook skill. Inactive WattzUp-only references are in Tools/WattzUpLegacySkills. The broken Windows-only orchestrate symlink was not copied.
 
 To sync: python3 Tools/AgentSkills/manage.py --sync
 To check: python3 Tools/AgentSkills/manage.py --check

@@ -1,0 +1,3 @@
+interface:
+  display_name: "UVCS Merge Accelerator"
+  short_description: "Prepare, triage and measure safe Unity merges"

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "repository": "VERIFIED_REPO@SERVER",
+  "base": "cs:100",
+  "source": {"head": "cs:101", "branch": "br:/main/task", "changes": [{"op":"M","path":"Assets/_Salinlahi/Scripts/Example.cs","item_id":"example-1"}]},
+  "destination": {"head": "cs:102","branch":"br:/main","changes":[{"op":"M","path":"Docs/Example.md","item_id":"example-2"}]},
+  "inventory_complete": false,
+  "heads_verified": false,
+  "workspace_safe": false,
+  "locks_clear": false,
+  "pending_work": true,
+  "preview": {"status":"unknown","evidence":"path to native preview output"},
+  "intent": {"source":"What changed and why","destination":"What must survive"},
+  "evidence": {"hashes": {}, "guid_meta_dependencies": [], "tests": [], "recovery": [], "git_uvcs_mapping": null},
+  "timings": []
+}
