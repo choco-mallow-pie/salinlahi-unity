@@ -13,10 +13,10 @@ import sys
 from pathlib import Path
 from urllib import error, parse, request
 
-SETTING = "WATTZUP_DISCORD_WEBHOOK_URL"
-VPS_CONFIG = Path.home() / ".config/environment.d/90-wattzup-discord.conf"
+SETTING = "SALINLAHI_DISCORD_WEBHOOK_URL"
+VPS_CONFIG = Path.home() / ".config/salinlahi-agent/discord-webhook.conf"
 HOSTS = {"discord.com", "discordapp.com", "canary.discord.com", "ptb.discord.com"}
-USER_AGENT = "DiscordBot (https://discord.com, 1.0) WattzUp-AgentDiscord/1.0"
+USER_AGENT = "DiscordBot (https://discord.com, 1.0) Salinlahi-AgentDiscord/1.0"
 MEMBERS_FILE = Path(__file__).with_name("members.json")
 
 
@@ -145,7 +145,7 @@ def make_request(url, message, images, mention_user_ids=()):
     if not images:
         return request.Request(url, payload, {"Content-Type": "application/json", "User-Agent": USER_AGENT}, method="POST")
 
-    boundary = "wattzup-" + secrets.token_hex(16)
+    boundary = "salinlahi-" + secrets.token_hex(16)
     body = bytearray()
 
     def part(headers, data):
